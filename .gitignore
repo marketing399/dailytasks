@@ -1,0 +1,18 @@
+# Node / Vite
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.vercel/
+*.log
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+Desktop.ini
